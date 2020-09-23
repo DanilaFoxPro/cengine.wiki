@@ -1,0 +1,1 @@
+State structure allow to bind functions to specific events. For example, the `draw()` event gets called right after the screen is cleared in preparation for drawing. To register your own events, create your own state via `state_get_empty()`, populate needed function pointers with pointers to your functions, and add it to the state manager via `state_manager_push()`.
